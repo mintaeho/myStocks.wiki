@@ -24,6 +24,7 @@ Client는 JSP + JQeury를 사용하였으며, 부트스트랩 4.0을 적용하�
 Spring JPA 적용<br/>
 View는 JSP → Vue → Angular 를 차례대로 적용<br/>
 설계 및 개발결과를 레퍼런스로 활용할 수 있도록 정리<br/>
+AWS에 서비스 무중단 배포 구현<br/>
 
 <p></p>
 1. 화면설계<br/>
